@@ -13,8 +13,8 @@ One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian mo
  
 One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). The models is based on USA COVID-19 cases and is based on [Bettencourt & Ribeiro ](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002185) approach in calculating  daily R0. 
 
-We have used the same approach with further additions in order to enhance the accuracy and explanatory value of COVID-19's R0 overtime. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thank for developing such a sophisticated model.
-$\lambda$ 
+We have used the same approach with further enhancements to the model in order to imporove the accuracy and explanatory value of the Bayesian model of COVID-19's R0 estimation. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thank for developing such a sophisticated model.
+
 As above mentioned, not adding nu-detected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) each day. For example, we modified the original model in order to obtain Australian, NSW daily R0 cases. Graph is shown below. 
 
 R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0 figures <1 indicates that the pandemic is under control. However, there is a sharp incline in R0 figures after 3rd March. This inconsistency indicates that the model does not capture true R0 values when there is few COVID-19 tests. And it leads decision makers false sense of confidence. 
@@ -22,3 +22,6 @@ R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0
 ![Figure_RealtimeRtwithnewtotalonpriorandlambda](https://user-images.githubusercontent.com/49085331/82523753-6f0d3380-9b70-11ea-9037-cb816e5bf598.png)
 
 
+Currently, it is impossible to obtain number of UN-known and asymptomatic cases unless nation-wide COVID-19 tests. (The other alternative would be to perform nation-wide random testing which would help the modelling). As far as we are aware, this has not been performed in Australia.
+
+However, statistically, 
