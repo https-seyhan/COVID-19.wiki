@@ -19,13 +19,13 @@ We have used the same approach with further enhancements to the model in order t
 
 Using number of detected cases  only for modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
-Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) each day. 
+Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) possion distribution for each day. 
 
-For example, we modified the original model in order to obtain Australian, NSW daily R0 cases. Graph is shown below. 
-
-R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0 figures <1 indicates that the pandemic is under control. However, there is a sharp incline in R0 figures after 3rd March. This inconsistency indicates that the model does not capture true R0 values when there is few COVID-19 tests. And it leads decision makers false sense of confidence. 
+For example, we applied the model to Australian NSW COVID-19 [cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) in order to obtain daily R0 figures (we modified the original model NSW cases). The daily R0 Graph is shown below. 
 
 ![Figure_RealtimeRtwithnewtotalonpriorandlambda](https://user-images.githubusercontent.com/49085331/82523753-6f0d3380-9b70-11ea-9037-cb816e5bf598.png)
+
+R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0 figures <1 indicates that the pandemic is under control. However, there is a sharp incline in R0 figures after 3rd March. This inconsistency indicates that the model does not capture true R0 values when there is few COVID-19 tests. And it leads decision makers false sense of confidence. 
 
 ### Proposed Solution:
 
