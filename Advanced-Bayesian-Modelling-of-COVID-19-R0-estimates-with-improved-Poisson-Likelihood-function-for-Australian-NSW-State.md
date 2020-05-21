@@ -35,3 +35,17 @@ We need to add undetected (and asymptomatic) cases of Covid-19 into the our mode
 Currently, it is impossible to obtain number of UN-known and asymptomatic cases unless nation-wide COVID-19 tests. (The other alternative would be to perform nation-wide random testing which would help the modelling). As far as we are aware, this has not been performed in Australia.
 
 However, we could get indirect indication change ratio of undetected an asymptomatic cases. Statistically, daily ratio of new_cases vs. total cases indicates the ratio of undetected and asymptomatic cases vs. daily total cases. Our assumption is that there is positive correlation between detected COVID-19 and undetected cases. That is to say if there is a additional unit of increase in detected daily COVID-19 cases (positive results of COVID-19 test cases of a given day), then there is also additional unit of increase in undetected cases and vice verse.
+
+### Current Model's Likelihood Function:
+
+Current model uses Poisson distribution with previous day's R0 and number of cases as input in calculating the likelihood numbers.The authors mention [The derivation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002185) of below likelihood function. The likelihood function does not consider the undetected and asymptomatic cases.
+
+$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$
+
+### Proposed Likelihood Function:
+
+Since above likelihood function does not contain any information on undetected and asymptomatic cases, the lambda (number of average cases per day) will be underestimated (bias).
+
+We proposed new Poisson likelihood function that includes change ratio of daily new cases on daily totals. This ratio will indicate unobserved COVID-19 daily cases.
+
+$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + Delta(daily new cases / daily total cases)
