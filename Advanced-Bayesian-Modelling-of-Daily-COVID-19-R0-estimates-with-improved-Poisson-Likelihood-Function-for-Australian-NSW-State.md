@@ -90,6 +90,12 @@ date|ML|Low_90|High_90
 2020-02-21|0.512821|0|5.333333
 2020-02-26|0.564103|0|5.282051
 2020-02-27|0.564103|0|5.282051
-**2020-02-28|0.564103|0|5.230769**
-**2020-02-29|2.615385|0.102564|5.384615**
+2020-02-28|0.564103|0|5.230769
+2020-02-29|2.615385|0.102564|5.384615
 2020-03-01|3.589744|0.25641|5.538462
+
+R0 figure jumped by 5 fold at `2020-02-29` from previous day. This sudden jump in a single day indicates that  estimation of R0 in early stages of pandemic is inconsistent in the current model.
+
+### Applying Proposed Bayesian Model
+
+
