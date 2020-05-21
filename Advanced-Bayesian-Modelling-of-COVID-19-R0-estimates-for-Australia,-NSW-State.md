@@ -1,3 +1,4 @@
+### Background
 
 In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus.
 
@@ -19,7 +20,7 @@ We have used the same approach with further enhancements to the model in order t
 
 Purely using number of detected cases and previous day's R0 for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
-Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) possion distribution for each day. This called [Omitted Variable Bias](https://en.wikipedia.org/wiki/Omitted-variable_bias).
+Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) [Poisson distribution](https://en.wikipedia.org/wiki/Poisson_distribution) for each reporting day. This called [Omitted Variable Bias](https://en.wikipedia.org/wiki/Omitted-variable_bias).
 
 For example, we applied the model to Australian NSW COVID-19 [cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) in order to obtain daily R0 figures (we modified the original model NSW cases). The daily R0 Graph is shown below. 
 
@@ -29,8 +30,8 @@ R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0
 
 ### Proposed Solution:
 
-We need to add UN-detected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
+We need to add undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
 
 Currently, it is impossible to obtain number of UN-known and asymptomatic cases unless nation-wide COVID-19 tests. (The other alternative would be to perform nation-wide random testing which would help the modelling). As far as we are aware, this has not been performed in Australia.
 
-However, statistically, daily ratio of new_cases vs. daily total cases indicates the ratio of 'UN-detected' cases vs. daily total cases. And by adding daily 
+However, we could get indirect indication change ratio of undetected an asymptomatic cases. Statistically, daily ratio of new_cases vs. total cases indicates the ratio of undetected and asymptomatic cases vs. daily total cases. Our assumption is that there is positive correlation between detected COVID-19 and undetected cases. That is to say if there is a increase in detected cases (positive COVID-19 cases within the tested population) there is also increase in undetected cases and vice verse.
