@@ -54,7 +54,7 @@ By adding ratio of daily new cases over daily total cases will provide more accu
 
 Let's look at the change of ratio overtime of NSW COVID-19 cases.
 
-![Figure_newcasestotalcases](https://user-images.githubusercontent.com/49085331/82552878-515ac100-9ba6-11ea-80fc-2e0db0f476db.png)
+
 
 At the beginning of testing, there would more untested COVID-19 infected individuals in NSW than identified cases.
 
