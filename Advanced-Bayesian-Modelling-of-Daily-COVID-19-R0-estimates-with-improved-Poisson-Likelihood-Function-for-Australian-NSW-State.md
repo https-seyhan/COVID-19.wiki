@@ -52,9 +52,11 @@ $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \casesnew_t / \casestotal_t
 
 By adding ratio of daily new cases over daily total cases will provide more accurate R0 estimation in comparison to current model.
 
-### Actual Example of NSW cases:
+### Actual Example of Australian cases:
 
-Let's look at the change of ratio overtime of NSW COVID-19 cases.
+Let's look at the change of new to total cases ratio overtime of COVID-19 cases in Australia.
+
+We used
 
 ![Figure_newcasestotalcases](https://user-images.githubusercontent.com/49085331/82553768-093c9e00-9ba8-11ea-8dd0-9ab858fc435e.png)
 
