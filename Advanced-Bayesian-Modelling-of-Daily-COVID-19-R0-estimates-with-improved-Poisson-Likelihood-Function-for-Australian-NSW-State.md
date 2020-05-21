@@ -58,6 +58,7 @@ Let's look at the change of ratio overtime of NSW COVID-19 cases.
 
 At start of the testing, we would expect that there would more untested COVID-19 infected individuals in NSW than identified cases. Thus ratio starts at 1 then declines rapidly as more tests are perfomed. As the number of tested increases and the number of new cases changes daily, ratio becomes wobbly. Finally, overtime, this ratio becomes flat which indicates that there is a decline in pandemic in NSW. So, in light of above graph we would expect that daily R0 numbers will became steady and less than 1 overtime.
 
+### Results:
 
 
 
