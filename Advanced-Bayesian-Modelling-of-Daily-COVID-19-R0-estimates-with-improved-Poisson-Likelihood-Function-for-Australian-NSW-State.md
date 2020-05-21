@@ -81,5 +81,15 @@ By applying NSW COVID-19 data to the Bayesian model described in [Estimating COV
 
 The issue with the model is that it does not accurately calculate the R0's in the early days of COVID-19 tests. For example, anybody looking at the R0 figures at end of February would think that the pandemic is under control. But in reality, at that time COVID-19 virus was spreading in high velocity.  
 
-
-
+date|ML|Low_90|High_90
+----|------|----|----
+2020-01-22|0|0|5.487179
+2020-01-24|0.358974|0|5.435897
+2020-01-25|0.461538|0|5.384615
+2020-01-30|0.461538|0.051282|5.384615
+2020-02-21|0.512821|0|5.333333
+2020-02-26|0.564103|0|5.282051
+2020-02-27|0.564103|0|5.282051
+**2020-02-28|0.564103|0|5.230769**
+**2020-02-29|2.615385|0.102564|5.384615**
+2020-03-01|3.589744|0.25641|5.538462
