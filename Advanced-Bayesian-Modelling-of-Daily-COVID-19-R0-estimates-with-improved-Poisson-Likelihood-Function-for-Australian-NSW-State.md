@@ -1,6 +1,6 @@
 ### Background
 
-In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus.
+In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus. Currently, COvid-19 pandemic seems to be under control. Daily detected cases are less 40 and change in daily cases are minimal.
 
 However, due to unknown (undetected and Asymptomatic) cases, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
 
@@ -71,7 +71,7 @@ The reason we chose 14 days MA is that COVID-19 virus, on average, its effect on
 
 ![NSW COVID-19 Cases](https://user-images.githubusercontent.com/49085331/82561978-b4088880-9bb7-11ea-81f9-f3b6c8e66435.png)
 
-Number of detected COVID-19 cases are increased significantly in March. We believe the increase was due to the increased number of tests performed and lack of social distance in NSW. Currently, the bell curve is flat and change in number of detected daily cases are minimal. This is due to increased tests and most people adopting the social distance measures.
+Number of detected COVID-19 cases are increased significantly in March. We believe the increase was due to the increased number of tests performed and lack of social distance in NSW. Currently, the bell curve is flat and change in number of detected daily cases are minimal. This is due to increased tests and most people adopting the social distance rules.
 
 
 
