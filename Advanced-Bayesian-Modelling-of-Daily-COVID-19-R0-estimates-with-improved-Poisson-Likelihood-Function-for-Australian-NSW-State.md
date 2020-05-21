@@ -40,7 +40,7 @@ However, we could get indirect indication change ratio of undetected an asymptom
 
 Current model uses Poisson distribution with previous day's R0 and number of cases as input in calculating the likelihood numbers.The authors mention [The derivation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002185) of below likelihood function. The likelihood function does not consider the undetected and asymptomatic cases.
 
-$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$
+$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ 
 
 ### Proposed New Likelihood Function:
 
@@ -48,6 +48,6 @@ Since above likelihood function does not contain any information on undetected a
 
 We propose new Poisson likelihood function that includes change ratio of daily new cases on daily totals. This ratio will indicate unobserved COVID-19 daily cases.
 
-$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + Delta(daily new cases / daily total cases)
+$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \ casesnew_t / \ casestotal_t
 
 
