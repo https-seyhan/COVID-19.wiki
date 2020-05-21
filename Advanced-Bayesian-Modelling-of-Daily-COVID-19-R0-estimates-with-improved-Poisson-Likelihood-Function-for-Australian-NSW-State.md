@@ -16,9 +16,9 @@ One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R
 
 We have used the same approach with further enhancements to the model in order to improve the accuracy and explanatory value of the Bayesian model of COVID-19's R0 estimation. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thank for developing such a sophisticated model.
 
-### Problem:
+### Discussion:
 
-Purely using number of detected cases and previous day's R0 for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
+Only using number of detected cases and previous day's R0 for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
 Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) [Poisson distribution](https://en.wikipedia.org/wiki/Poisson_distribution) for each reporting day. This called [Omitted Variable Bias](https://en.wikipedia.org/wiki/Omitted-variable_bias).
 
@@ -52,7 +52,7 @@ $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \casesnew_t / \casestotal_t
 
 By adding ratio of daily new cases over daily total cases will provide more accurate R0 estimation in comparison to current model.
 
-### Actual Example of Australian cases:
+### Real-time Examples of Australian cases:
 
 Let's look at the change of new to total cases ratio overtime of COVID-19 cases in Australia.
 
