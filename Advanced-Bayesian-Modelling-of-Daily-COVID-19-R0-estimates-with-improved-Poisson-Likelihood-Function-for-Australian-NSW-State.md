@@ -1,4 +1,4 @@
-### Background
+## Background
 
 In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases are less 40 and change in daily cases are minimal.
 
@@ -16,7 +16,7 @@ One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R
 
 We have used the same approach with further enhancements to the model in order to improve the accuracy and explanatory value of the Bayesian model of COVID-19's R0 estimation. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thank for developing such a sophisticated model.
 
-### Discussion
+##  Discussion
 
 Only using number of detected cases and previous day's R0 for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
@@ -28,7 +28,7 @@ For example, we applied the model to Australian NSW COVID-19 [cases](https://dat
 
 R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0 figures <1 indicates that the pandemic is under control. However, there is a sharp incline in R0 figures after 3rd March. This inconsistency indicates that the model does not capture true R0 values when there is few COVID-19 tests. And it leads decision makers false sense of confidence. 
 
-### Proposed Solution
+##  Proposed Solution
 
 We need to add undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
 
@@ -36,13 +36,13 @@ Currently, it is impossible to obtain number of UN-known and asymptomatic cases 
 
 However, we could get indirect indication change ratio of undetected an asymptomatic cases. Statistically, daily ratio of new_cases vs. total cases indicates the ratio of undetected and asymptomatic cases vs. daily total cases. Our assumption is that there is positive correlation between detected COVID-19 and undetected cases. That is to say if there is a additional unit of increase in detected daily COVID-19 cases (positive results of COVID-19 test cases of a given day), then there is also additional unit of increase in undetected cases and vice verse.
 
-### Current Model's Likelihood Function:
+## Current Model's Likelihood Function
 
 Current model uses Poisson distribution with previous day's R0 and number of cases as input in calculating the likelihood numbers.The authors mention [The derivation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002185) of below likelihood function. The likelihood function does not consider the undetected and asymptomatic cases.
 
 $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ 
 
-### Proposed New Likelihood Function:
+## Proposed New Likelihood Function
 
 Since above likelihood function does not contain any information on undetected and asymptomatic cases, the lambda (number of average cases per day) will be underestimated (bias).
 
@@ -52,7 +52,7 @@ $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \casesnew_t / \casestotal_t
 
 By adding ratio of daily new cases over daily total cases will provide more accurate R0 estimation in comparison to current model.
 
-### Real-time Examples of Australian cases
+##  Real-time Examples of Australian cases
 
 Let's look at the change of new to total cases ratio overtime of COVID-19 cases in Australia.
 
@@ -62,7 +62,7 @@ We used [Coronavirus (COVID-19) Testing](https://covid.ourworldindata.org/data/o
 
 At start of the testing, we would expect that there would more untested COVID-19 infected individuals in NSW than identified cases. Thus ratio starts at 1 then declines rapidly as more tests are performed. As the number of tested increases and the number of new cases changes daily, ratio becomes wobbly. Finally, overtime, this ratio becomes flat which indicates that there is a decline in pandemic in NSW. So, in light of above graph we would expect that daily R0 numbers will became steady and less than 1 overtime.
 
-### Real-time R0 estimation of NSW COVID-19 pandemic cases
+## Real-time R0 estimation of NSW COVID-19 pandemic cases
 
 Initially, we use the model of [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). We also made some changes to the code to justify it to the daily NSW COVID-19 cases publish by the [NSW Government Daily COV-19 cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv).
 
@@ -73,7 +73,9 @@ The reason we chose 14 days MA is that COVID-19 virus, on average, its effect on
 
 Number of detected COVID-19 cases are increased significantly in March. We believe the increase was due to the increased number of tests performed and lack of social distance in NSW. Currently, the bell curve is flat and change in number of detected daily cases are minimal. This is due to increased tests and most people adopting the social distance rules.
 
-# Using current Bayesian model
+### Applying Current Bayesian Model
+
+By applying NSW COVID-19 data to the Bayesian model described in [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb), we get below results.
 
 
 
