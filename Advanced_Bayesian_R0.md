@@ -13,5 +13,5 @@ One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian mo
  
 One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). The models is based on USA COVID-19 cases and is based on [Bettencourt & Ribeiro ](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002185) approach in calculating  daily R0. 
 
-We have used the same approach with further additions in order to enhance the accuracy and explanatory value of COVID-19's R0 overtime. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to talk for developing such a model.
+We have used the same approach with further additions in order to enhance the accuracy and explanatory value of COVID-19's R0 overtime. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thanks for developing such a sophisticated model.
 
