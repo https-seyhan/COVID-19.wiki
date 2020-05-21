@@ -5,7 +5,7 @@ However, due to unknown (undetected and Asymptomatic) cases, current R0 models a
 
 https://www.abc.net.au/news/2020-03-17/coronavirus-cases-data-reveals-how-covid-19-spreads-in-australia/12060704?nw=0
 
-An infected person in the community could potentially spread the virus to four additional healthy individuals ([The problem with combining R ratios](https://plus.maths.org/content/problem-combining-r-rates)). Therefore, underestimated calculation of R0 leads further expansion of CoVID-19 in communities. 
+An infected person in communities could potentially spread the virus to four additional healthy individuals ([The problem with combining R ratios](https://plus.maths.org/content/problem-combining-r-rates)). Therefore, underestimated calculation of R0 leads further expansion of CoVID-19 in communities. 
 
 One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian modeling. We believe Bayesian models are better in estimating COVID-19 R0s overtime. Bayesian approach enhances the R0 modeling in two fold:
 * Incorporates the prior belief of R0 (base rate) with the diagnostics evidence in assessing hypothesis.
@@ -17,9 +17,9 @@ We have used the same approach with further enhancements to the model in order t
 
 ### Problem:
 
-Using number of detected cases  only for modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
+Purely using number of detected cases for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
-Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) possion distribution for each day. 
+Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) possion distribution for each day. This called omitted variable bias.
 
 For example, we applied the model to Australian NSW COVID-19 [cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) in order to obtain daily R0 figures (we modified the original model NSW cases). The daily R0 Graph is shown below. 
 
