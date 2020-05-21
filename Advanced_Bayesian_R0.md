@@ -17,3 +17,4 @@ We have used the same approach with further additions in order to enhance the ac
 
 ![NSW](/home/saul/corona/Figure_RealtimeRtwithnewtotalonpriorandlambda.png)
 
+file:///home/saul/corona/Figure_RealtimeRtwithnewtotalonpriorandlambda.png
