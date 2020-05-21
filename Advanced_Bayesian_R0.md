@@ -15,4 +15,6 @@ One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R
 
 We have used the same approach with further additions in order to enhance the accuracy and explanatory value of COVID-19's R0 overtime. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thanks for developing such a sophisticated model.
 
+![Figure_RealtimeRtwithnewtotalonpriorandlambda](https://user-images.githubusercontent.com/49085331/82523753-6f0d3380-9b70-11ea-9037-cb816e5bf598.png)
+
 
