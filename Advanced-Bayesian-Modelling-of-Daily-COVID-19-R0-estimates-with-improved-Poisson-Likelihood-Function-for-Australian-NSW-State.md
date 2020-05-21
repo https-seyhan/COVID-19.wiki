@@ -98,5 +98,8 @@ Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previ
 
 ### Applying Proposed Bayesian Model
 
+![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82576000-8f6adb80-9bcc-11ea-8e24-4739254e3413.png)
+
+
 
 
