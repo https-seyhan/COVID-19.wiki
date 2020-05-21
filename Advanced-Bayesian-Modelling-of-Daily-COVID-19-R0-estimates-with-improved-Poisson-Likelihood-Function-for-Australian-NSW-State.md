@@ -62,18 +62,16 @@ We used [Coronavirus (COVID-19) Testing](https://covid.ourworldindata.org/data/o
 
 At start of the testing, we would expect that there would more untested COVID-19 infected individuals in NSW than identified cases. Thus ratio starts at 1 then declines rapidly as more tests are performed. As the number of tested increases and the number of new cases changes daily, ratio becomes wobbly. Finally, overtime, this ratio becomes flat which indicates that there is a decline in pandemic in NSW. So, in light of above graph we would expect that daily R0 numbers will became steady and less than 1 overtime.
 
-### Real-time RO estimation of NSW COVID-19 pandemic cases
+### Real-time R0 estimation of NSW COVID-19 pandemic cases
 
 Initially, we use the model of [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). We also made some changes to the code to justify it to the daily NSW COVID-19 cases publish by the [NSW Government Daily COV-19 cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv).
 
 We started of by plotting actual daily COVID-19 cases and 14 days Moving Average(MA) of cases overtime.
 The reason we chose 14 days MA is that COVID-19 virus, on average, its effect on infected individuals.
 
-
 ![NSW COVID-19 Cases](https://user-images.githubusercontent.com/49085331/82561978-b4088880-9bb7-11ea-81f9-f3b6c8e66435.png)
 
-
-
+Number of detected COVID-19 cases are increased significantly in March. We believe the increase was due to the increased number of tests performed and lack of social distance in NSW. Currently, the bell curve is flat and change in number of detected daily cases are minimal. This is due to increased tests and most people adopting the social distance measures.
 
 
 
