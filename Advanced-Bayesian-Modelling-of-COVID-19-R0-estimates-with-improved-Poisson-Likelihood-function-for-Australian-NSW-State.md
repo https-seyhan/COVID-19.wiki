@@ -42,10 +42,12 @@ Current model uses Poisson distribution with previous day's R0 and number of cas
 
 $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$
 
-### Proposed Likelihood Function:
+### Proposed New Likelihood Function:
 
 Since above likelihood function does not contain any information on undetected and asymptomatic cases, the lambda (number of average cases per day) will be underestimated (bias).
 
-We proposed new Poisson likelihood function that includes change ratio of daily new cases on daily totals. This ratio will indicate unobserved COVID-19 daily cases.
+We propose new Poisson likelihood function that includes change ratio of daily new cases on daily totals. This ratio will indicate unobserved COVID-19 daily cases.
 
 $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + Delta(daily new cases / daily total cases)
+
+
