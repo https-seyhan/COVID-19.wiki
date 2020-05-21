@@ -56,9 +56,9 @@ By adding ratio of daily new cases over daily total cases will provide more accu
 
 Let's look at the change of new to total cases ratio overtime of COVID-19 cases in Australia.
 
-We used
+We used [Coronavirus (COVID-19) Testing](https://covid.ourworldindata.org/data/owid-covid-data.csv) for our analysis. This dataset contains daily reported world wide COVID-19 testcases by county.
 
-![Figure_newcasestotalcases](https://user-images.githubusercontent.com/49085331/82553768-093c9e00-9ba8-11ea-8dd0-9ab858fc435e.png)
+![Figure_newcasestotalcases](https://user-images.githubusercontent.com/49085331/82556764-bcf45c80-9bad-11ea-9035-c591f02b7d79.png)
 
 At start of the testing, we would expect that there would more untested COVID-19 infected individuals in NSW than identified cases. Thus ratio starts at 1 then declines rapidly as more tests are performed. As the number of tested increases and the number of new cases changes daily, ratio becomes wobbly. Finally, overtime, this ratio becomes flat which indicates that there is a decline in pandemic in NSW. So, in light of above graph we would expect that daily R0 numbers will became steady and less than 1 overtime.
 
