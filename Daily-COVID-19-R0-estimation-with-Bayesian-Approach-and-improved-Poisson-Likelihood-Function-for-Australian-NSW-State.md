@@ -104,7 +104,7 @@ Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previ
 ![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82576173-d5c03a80-9bcc-11ea-8179-02f63620cb45.png)
 
 
-date| ML||Low_90| High_90 
+date|ML|Low_90| High_90 
 ----|------|----|----
 2020-01-22|0.000000|0.000000|5.487179
 2020-01-24|0.461538|0.051282|5.435897
