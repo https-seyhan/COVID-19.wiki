@@ -11,3 +11,4 @@ One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian mo
 * Incorporates the prior belief of R0 (base rate) with the diagnostics evidence in assessing hypothesis.
 * Probabilities of R0 are adjusted as new evidences of COVID-19 cases surface.
  
+One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). The models is based on USA COVID-19 cases and is based on [Bettencourt & Ribeiro ](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002185) approach in calculating R0.
