@@ -3,7 +3,7 @@ In these COVID-19 days accurately calculating the R0 (R naught) is tremulously i
 
 However, due to unknown (undetected and Asymptomatic) cases, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). Infected person in the community could potentially spread the virus to four additional healthy individuals ([The problem with combining R ratios](https://plus.maths.org/content/problem-combining-r-rates)). Therefore, underestimated calculation of R0 leads further expansion of CoVID-19 in communities. 
 
-One of the sophisticated approaches to calculate the R0 is to use Bayesian modeling. We believe Bayesian models are better in estimating R0. Bayesian approach enhances the R0 in two fold:
+One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian modeling. We believe Bayesian models are better in estimating COVID-19 R0s overtime. Bayesian approach enhances the R0 modeling in two fold:
 * Incorporates the prior belief of R0 (base rate) with the diagnostics evidence in assessing hypothesis.
 * Probabilities of R0 are adjusted as new evidences of COVID-19 cases surface.
  
