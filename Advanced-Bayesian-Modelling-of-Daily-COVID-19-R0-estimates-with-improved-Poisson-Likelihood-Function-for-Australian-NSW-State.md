@@ -77,7 +77,9 @@ Number of detected COVID-19 cases are increased significantly in March. We belie
 
 By applying NSW COVID-19 data to the Bayesian model described in [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb), we get below results.
 
+![Previous_RealtimeRt](https://user-images.githubusercontent.com/49085331/82565213-6000a280-9bbd-11ea-992d-00e7eae678c6.png)
 
+The issue with the model is that it does not accurately calculate the R0's in the early days of COVID-19 tests. For example, anybody looking at the R0 figures at end of February would think that the pandemic is under control. But in reality, at that time COVID-19 virus was spreading in high velocity.  
 
 
 
