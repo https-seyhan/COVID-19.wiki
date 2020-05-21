@@ -16,7 +16,7 @@ One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R
 
 We have used the same approach with further enhancements to the model in order to improve the accuracy and explanatory value of the Bayesian model of COVID-19's R0 estimation. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thank for developing such a sophisticated model.
 
-### Discussion:
+### Discussion
 
 Only using number of detected cases and previous day's R0 for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
@@ -52,7 +52,7 @@ $$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \casesnew_t / \casestotal_t
 
 By adding ratio of daily new cases over daily total cases will provide more accurate R0 estimation in comparison to current model.
 
-### Real-time Examples of Australian cases:
+### Real-time Examples of Australian cases
 
 Let's look at the change of new to total cases ratio overtime of COVID-19 cases in Australia.
 
@@ -62,7 +62,10 @@ We used [Coronavirus (COVID-19) Testing](https://covid.ourworldindata.org/data/o
 
 At start of the testing, we would expect that there would more untested COVID-19 infected individuals in NSW than identified cases. Thus ratio starts at 1 then declines rapidly as more tests are performed. As the number of tested increases and the number of new cases changes daily, ratio becomes wobbly. Finally, overtime, this ratio becomes flat which indicates that there is a decline in pandemic in NSW. So, in light of above graph we would expect that daily R0 numbers will became steady and less than 1 overtime.
 
-### Results:
+### Real-time RO estimation of NSW COVID-19 pandemic cases
+
+
+
 
 
 
