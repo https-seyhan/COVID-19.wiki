@@ -1,5 +1,5 @@
 
-In these COVID-19 days accurately calculating the R0 (R naught) is tremulously imported in terms of beating the virus.
+In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus.
 
 However, due to unknown (undetected and Asymptomatic) cases, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
 
@@ -15,5 +15,4 @@ One of the Real-Time Bayesian R0 calculation models is [Estimating COVID-19's $R
 
 We have used the same approach with further additions in order to enhance the accuracy and explanatory value of COVID-19's R0 overtime. We also use their model as base for our modeling and stayed loyal to the graph structure of their model. We would like to thanks for developing such a sophisticated model.
 
-file:///home/saul/corona/Figure_RealtimeRtwithnewtotalonpriorandlambda.png
-
+![Real-time R0 overtime](file:///home/saul/corona/Figure_RealtimeRtwithnewtotalonpriorandlambda.png)
