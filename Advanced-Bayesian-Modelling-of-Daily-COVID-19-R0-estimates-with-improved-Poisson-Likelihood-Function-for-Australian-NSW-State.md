@@ -28,7 +28,7 @@ For example, we applied the model to Australian NSW COVID-19 [cases](https://dat
 
 R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0 figures <1 indicates that the pandemic is under control. However, there is a sharp incline in R0 figures after 3rd March. This inconsistency indicates that the model does not capture true R0 values when there is few COVID-19 tests. And it leads decision makers false sense of confidence. 
 
-### Proposed Solution:
+### Proposed Solution
 
 We need to add undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
 
@@ -66,10 +66,11 @@ At start of the testing, we would expect that there would more untested COVID-19
 
 Initially, we use the model of [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). We also made some changes to the code to justify it to the daily NSW COVID-19 cases publish by the [NSW Government Daily COV-19 cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv).
 
-We started of by plotting actual daily COVID-19 cases and 14 days Moving Average overtime.
+We started of by plotting actual daily COVID-19 cases and 14 days Moving Average(MA) of cases overtime.
+The reason we chose 14 days MA is that COVID-19 virus, on average, its effect on infected individuals.
 
 
-
+![NSW COVID-19 Cases](https://user-images.githubusercontent.com/49085331/82561978-b4088880-9bb7-11ea-81f9-f3b6c8e66435.png)
 
 
 
