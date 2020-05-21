@@ -48,6 +48,9 @@ Since above likelihood function does not contain any information on undetected a
 
 We propose new Poisson likelihood function that includes change ratio of daily new cases on daily totals. This ratio will indicate unobserved COVID-19 daily cases.
 
-$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \ casesnew_t / \ casestotal_t
+$$ \lambda = k_{t-1}e^{\gamma(R_t-1)}$$ + \casesnew_t / \casestotal_t
+
+By adding ratio of daily new cases over daily total cases will provide more accurate R0 estimation in comparison to current model.
+
 
 
