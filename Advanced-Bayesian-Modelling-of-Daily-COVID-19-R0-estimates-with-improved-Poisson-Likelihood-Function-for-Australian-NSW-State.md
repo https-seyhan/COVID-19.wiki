@@ -64,7 +64,12 @@ At start of the testing, we would expect that there would more untested COVID-19
 
 ### Real-time RO estimation of NSW COVID-19 pandemic cases
 
-initially, we use the model of [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). We also made some changes to the code to justify it to the daily NSW COVID-19 cases publish by the NSW government.
+Initially, we use the model of [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb). We also made some changes to the code to justify it to the daily NSW COVID-19 cases publish by the [NSW Government Daily COV-19 cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv).
+
+We started of by plotting actual daily COVID-19 cases and 14 days Moving Average overtime.
+
+
+
 
 
 
