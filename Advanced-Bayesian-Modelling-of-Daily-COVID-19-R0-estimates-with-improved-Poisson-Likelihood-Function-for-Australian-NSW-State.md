@@ -1,6 +1,6 @@
 ## Background
 
-In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases are less 40 and change in daily cases are minimal.
+In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change in daily cases are minimal.
 
 However, due to unknown (undetected and Asymptomatic) cases, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
 
@@ -94,8 +94,9 @@ date|ML|Low_90|High_90
 2020-02-29|2.615385|0.102564|5.384615
 2020-03-01|3.589744|0.25641|5.538462
 
-R0 figure jumped by 5 fold at `2020-02-29` from previous day. This sudden jump in a single day indicates that  estimation of R0 in early stages of pandemic is inconsistent in the current model.
+Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previous day. This ML sudden jump in a single day indicates that  estimation of R0 in early stages of pandemic is inconsistent in the current model. And it is most likely that ML numbers are under estimated across the period. We believe that it is due to omitting undetected and asymptomatic cases in the model. We address and solve the issue in our proposed approach.
 
 ### Applying Proposed Bayesian Model
+
 
 
