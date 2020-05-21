@@ -17,9 +17,9 @@ We have used the same approach with further enhancements to the model in order t
 
 ### Problem:
 
-Purely using number of detected cases for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
+Purely using number of detected cases and previous day's R0 for Bayesian R0 modelling is not sufficient to accurately predict the R (The effective reproduction number) value of an pandemic.
 
-Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) possion distribution for each day. This called omitted variable bias.
+Not adding undetected and asymptomatic cases into the model results in under estimated average number of cases ($\lambda$) possion distribution for each day. This called [Omitted Variable Bias](https://en.wikipedia.org/wiki/Omitted-variable_bias).
 
 For example, we applied the model to Australian NSW COVID-19 [cases](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) in order to obtain daily R0 figures (we modified the original model NSW cases). The daily R0 Graph is shown below. 
 
