@@ -105,6 +105,7 @@ We applied the same Australian COVID-19 data to our proposed model. The results 
 
 ![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82631101-11441e80-9c38-11ea-8811-0f1befe43470.png)
 
+in fact, as can be observed from above graph, at the start of testing period, RO numbers gradually increase and passes 1. This is contrary to the current model where there is a huge jump from less than 1 to 2.6 in a single day which makes the model less reliable in getting the true R0 figures.
 
 ![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82630669-c544aa00-9c36-11ea-8c3d-8ff5c2b73d6e.png)
 
