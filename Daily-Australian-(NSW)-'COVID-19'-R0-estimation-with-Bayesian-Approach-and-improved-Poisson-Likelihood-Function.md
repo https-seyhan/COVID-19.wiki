@@ -1,6 +1,6 @@
 ## Background
 
-In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
+In these COVID-19 days accurately calculating the R0 ( [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) R naught) is tremendously imported. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
 
 However, due to unknown (undetected and Asymptomatic) COVID-19 cases it is quite hard to R0  accurately.
 
