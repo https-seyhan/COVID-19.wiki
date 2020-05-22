@@ -126,6 +126,11 @@ date|ML|Low_90| High_90
 2020-02-29|1.435897|0.205128|5.487179
 2020-03-01|2.974359|0.410256|5.692308
 
+
+Our findings are also supported by daily Bayesian posterior distributions below. The distributions become confident quickly and assemble Poisson distribution in a short time.  
+
+Posteriors are pretty much determined my our improved likelihood function, By observing the posterior distributions below that almost perfectly match with the theoretical Poisson distribution, we could confidently say that the model proposed works well especially in the early days of pandemic.
+
 ![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82630669-c544aa00-9c36-11ea-8c3d-8ff5c2b73d6e.png)
 
 
