@@ -103,7 +103,7 @@ Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previ
 
 We applied the same Australian COVID-19 data to our proposed model. The results outperformed the current model in terms of estimation accuracy and explanatory value of COVID-19 reproduction rate on daily basis.
 
-![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82576000-8f6adb80-9bcc-11ea-8e24-4739254e3413.png)
+![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82631101-11441e80-9c38-11ea-8811-0f1befe43470.png)
 
 
 ![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82630669-c544aa00-9c36-11ea-8c3d-8ff5c2b73d6e.png)
