@@ -34,7 +34,7 @@ R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0
 
 ##  Proposed Solution
 
-We believe that the main contributor of miss-calculation of R0 is not including undetected an asymptomatic cases in the modeling.  We propose adding undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
+We believe that the main contributor of bias estimation of R0 is not including undetected an asymptomatic cases in the modeling.  We propose adding undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
 
 Currently, it is impossible to obtain number of unknown and asymptomatic cases unless nation-wide COVID-19 tests. (The other alternative would be to perform nation-wide random testing which would help the modelling). As far as we are aware, this has not been performed in Australia.
 
