@@ -1,6 +1,6 @@
 ## Background
 
-In these COVID-19 days accurately calculating the R0 ( [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) or R naught) is tremendously imported in terms of public health and word economy. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
+In these COVID-19 days accurately calculating the R0 ([Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) or R naught) is tremendously imported in terms of public health and word economy. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
 
 However, due to unknown (undetected and Asymptomatic) COVID-19 cases it is quite hard to R0  accurately.
 This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
