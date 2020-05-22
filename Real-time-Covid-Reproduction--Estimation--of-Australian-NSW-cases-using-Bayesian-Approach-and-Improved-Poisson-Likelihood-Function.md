@@ -8,12 +8,16 @@ We used the model [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com
 ### Data 
 We use [Australian NSW State's Daily COVID-19 infection](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) Australian NSW State's Daily COVID-19 infection and [worldwide daily reported COVID-19 cases data](https://covid.ourworldindata.org/data/owid-covid-data.csv). Both datasets are updated daily. So, we are able observe our COVID-19 Basic reproduction number estimations daily.
 
-Model
+### Model
 We use the Bayesian approach mentioned in  [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
 
 But we changed the Poisson [Likelihood function](https://en.wikipedia.org/wiki/Likelihood_function) by introducing undetected and asymptomatic cases into the model. As a result, our approach improved the accuracy of COVD-19 reproduction estimation, especially at early stages of the pandemic.
 
-Our model was implemented in Python programing language. Implementation of the model in Python programing language code
+Our model was implemented in Python programing language. Implementation of the model in Python programing language is [here](https://github.com/https-seyhan/COVID-19/blob/master/Advanced_covid19_Bayesian_prediction.py)
+
+### Keywords
+COVID-19, R0, Bayesian, Poisson, Likelihood Function, Australia, NSW, Artificial Intelligence, Machine Learning,
+Australian Department of Health
 
  
 
