@@ -1,4 +1,4 @@
-# [Seyhan Yildiz](https://www.linkedin.com/in/seyhan-yildiz-b3835521/) 
+### [Seyhan Yildiz](https://www.linkedin.com/in/seyhan-yildiz-b3835521/) 
 ## Summary
 
 Our aim in this exercise is to develop COVID-19 [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) estimation model that is accurate and has high explanatory value.
