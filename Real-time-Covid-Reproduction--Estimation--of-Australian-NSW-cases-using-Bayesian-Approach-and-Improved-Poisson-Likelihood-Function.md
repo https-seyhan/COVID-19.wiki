@@ -1,6 +1,6 @@
 ## Summary
 
-Our aim in this exercise is to developed COVID-19 [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) estimation model that is accurate and has high explanatory value.
+Our aim in this exercise is to develop COVID-19 [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) estimation model that is accurate and has high explanatory value.
 Especially, we would like to build models that predicts COVID-19 reproduction numbers in early stages of the pandemic.
 
 We used the model [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb) as our base and benefited greatly of their work. We would like to thank them for their work.
