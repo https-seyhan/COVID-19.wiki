@@ -3,12 +3,14 @@
 In these COVID-19 days accurately calculating the R0 ( [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) or R naught) is tremendously imported in terms of public health and word economy. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
 
 However, due to unknown (undetected and Asymptomatic) COVID-19 cases it is quite hard to R0  accurately.
-
-In other words, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
+This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
 
 https://www.abc.net.au/news/2020-03-17/coronavirus-cases-data-reveals-how-covid-19-spreads-in-australia/12060704?nw=0
 
 An infected person in communities could potentially spread the virus to four additional healthy individuals ([The problem with combining R ratios](https://plus.maths.org/content/problem-combining-r-rates)). Therefore, underestimated calculation of R0 leads further expansion of COVID-19 in communities. 
+
+
+In other words, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus.
 
 One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian modeling. We believe Bayesian models are better in estimating COVID-19 R0s overtime. Bayesian approach enhances the R0 modeling in two fold:
 * Incorporates the prior belief of R0 (base rate) with the diagnostics evidence in assessing hypothesis.
@@ -92,8 +94,8 @@ date|ML|Low_90|High_90
 2020-02-21|0.512821|0|5.333333
 2020-02-26|0.564103|0|5.282051
 2020-02-27|0.564103|0|5.282051
-2020-02-28|0.564103|0|5.230769
-2020-02-29|2.615385|0.102564|5.384615
+2**020-02-28|0.564103|0|5.230769**
+**2020-02-29|2.615385|0.102564|5.384615**
 2020-03-01|3.589744|0.25641|5.538462
 
 Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previous day. This ML sudden jump in a single day indicates that  estimation of R0 in early stages of pandemic is inconsistent in the current model. And it is most likely that ML numbers are under estimated across the period. We believe that it is due to omitting undetected and asymptomatic cases in the model. We address and solve the issue in our proposed approach.
