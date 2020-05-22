@@ -101,6 +101,8 @@ Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previ
 
 ### Applying Proposed Bayesian Model to Real-time Australian Data
 
+We applied the same Australian COVID-19 data to our proposed model. The results outperformed the current model in terms of estimation accuracy and explanatory value of COVID-19 reproduction rate on daily basis.
+
 ![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82576000-8f6adb80-9bcc-11ea-8e24-4739254e3413.png)
 
 
