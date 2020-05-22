@@ -106,7 +106,7 @@ We applied the same Australian COVID-19 data to our proposed model. The results 
 ![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82576000-8f6adb80-9bcc-11ea-8e24-4739254e3413.png)
 
 
-![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82576173-d5c03a80-9bcc-11ea-8179-02f63620cb45.png)
+![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82630669-c544aa00-9c36-11ea-8c3d-8ff5c2b73d6e.png)
 
 
 date|ML|Low_90| High_90 
