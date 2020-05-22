@@ -105,10 +105,13 @@ We applied the same Australian COVID-19 data to our proposed model. The results 
 
 ![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82631101-11441e80-9c38-11ea-8811-0f1befe43470.png)
 
-in fact, as can be observed from above graph, at the start of testing period, RO numbers gradually increase and passes 1. This is contrary to the current model where there is a huge jump from less than 1 to 2.6 in a single day which makes the model less reliable in getting the true R0 figures.
+In fact, as can be observed from above graph, at the start of testing period, R0 numbers gradually increase and passes 1. This is contrary to the current model where there is a huge jump from less than 1 to 2.6 in a single day which makes the model less reliable in getting the true R0 figures.
 
-![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82630669-c544aa00-9c36-11ea-8c3d-8ff5c2b73d6e.png)
+Decision makers will tremendously benefit from above graph when making public and economical decisions. For example, by observing R0 number consequently 21st to 28th of February, it is obvious to capture that the virus will spread much faster in coming days. But its only obvious on 29th of February (and probably too late) that the virus will spread faster.
 
+So, our proposed model informs the pandemic 8 days earlier. Below table shows confidence intervals (CI) and Maximum Likelihood (ML) numbers of first 10 days of pandemic at 90% confidence intervals in NSW, Australia.
+
+Incomprehension to the current model's ML and CI table above, of the same period, out proposed model's ML and CI much more accurate and consistent.
 
 date|ML|Low_90| High_90 
 ----|------|----|----
@@ -122,4 +125,9 @@ date|ML|Low_90| High_90
 2020-02-28|0.820513|0.102564|5.333333
 2020-02-29|1.435897|0.205128|5.487179
 2020-03-01|2.974359|0.410256|5.692308
+
+![Posteriors of Improved model](https://user-images.githubusercontent.com/49085331/82630669-c544aa00-9c36-11ea-8c3d-8ff5c2b73d6e.png)
+
+
+
 
