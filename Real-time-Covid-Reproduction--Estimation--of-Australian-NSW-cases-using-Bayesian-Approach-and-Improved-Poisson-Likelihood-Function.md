@@ -8,13 +8,18 @@ We used the model [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com
 ### Data 
 We use [Australian NSW State's Daily COVID-19 infection](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) Australian NSW State's Daily COVID-19 infection and [worldwide daily reported COVID-19 cases data](https://covid.ourworldindata.org/data/owid-covid-data.csv). Both datasets are updated daily. So, we are able observe our COVID-19 Basic reproduction number estimations daily.
 
+Model
+We use the Bayesian approach mentioned in  [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
 
+But we changed the Poisson [Likelihood function](https://en.wikipedia.org/wiki/Likelihood_function) by introducing undetected and asymptomatic cases into the model. As a result, our approach improved the accuracy of COVD-19 reproduction estimation, especially at early stages of the pandemic.
+
+Our model was implemented in Python programing language. Implementation of the model in Python programing language code
 
  
 
 ## Background
 
-In these COVID-19 days accurately calculating the R0 ([Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) or R naught) is tremendously imported in terms of public health and word economy. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
+In these COVID-19 days accurately calculating the R0 ([Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) or R naught) is tremendously imported in terms of public health and word economy. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and daily change rate of cases is minimal.
 
 However, due to unknown (undetected and Asymptomatic) COVID-19 cases it is quite hard to R0  accurately.
 This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
