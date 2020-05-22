@@ -34,9 +34,9 @@ R0 numbers between 25th Feb and 3rd March are below 1 according to the model. R0
 
 ##  Proposed Solution
 
-We need to add undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
+We believe that the main contributor of miss-calculation of R0 is not including undetected an asymptomatic cases in the modeling.  We propose adding undetected (and asymptomatic) cases of Covid-19 into the our modeling to get better R0 values. 
 
-Currently, it is impossible to obtain number of UN-known and asymptomatic cases unless nation-wide COVID-19 tests. (The other alternative would be to perform nation-wide random testing which would help the modelling). As far as we are aware, this has not been performed in Australia.
+Currently, it is impossible to obtain number of unknown and asymptomatic cases unless nation-wide COVID-19 tests. (The other alternative would be to perform nation-wide random testing which would help the modelling). As far as we are aware, this has not been performed in Australia.
 
 However, we could get indirect indication change ratio of undetected an asymptomatic cases. Statistically, daily ratio of new_cases vs. total cases indicates the ratio of undetected and asymptomatic cases vs. daily total cases. Our assumption is that there is positive correlation between detected COVID-19 and undetected cases. That is to say if there is a additional unit of increase in detected daily COVID-19 cases (positive results of COVID-19 test cases of a given day), then there is also additional unit of increase in undetected cases and vice verse.
 
