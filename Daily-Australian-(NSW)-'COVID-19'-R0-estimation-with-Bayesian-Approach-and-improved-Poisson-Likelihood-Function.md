@@ -1,8 +1,10 @@
 ## Background
 
-In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported in terms of beating the virus. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change in daily cases are minimal.
+In these COVID-19 days accurately calculating the R0 (R naught) is tremendously imported. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
 
-However, due to unknown (undetected and Asymptomatic) cases, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
+However, due to unknown (undetected and Asymptomatic) COVID-19 cases it is quite hard to R0  accurately.
+
+In other words, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus. This is an concerning issue since most of COVID-19 cases are asymptomatic [Over 90% of Covid-19 cases in Michigan treatment center are asymptomatic ](https://www.wxyz.com/news/over-90-of-covid-19-cases-in-michigan-treatment-center-are-asymptomatic). In Australia, 38% of cases accrued the virus locally.
 
 https://www.abc.net.au/news/2020-03-17/coronavirus-cases-data-reveals-how-covid-19-spreads-in-australia/12060704?nw=0
 
