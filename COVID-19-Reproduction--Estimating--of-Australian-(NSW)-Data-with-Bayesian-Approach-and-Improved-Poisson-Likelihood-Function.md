@@ -9,7 +9,6 @@ https://www.abc.net.au/news/2020-03-17/coronavirus-cases-data-reveals-how-covid-
 
 An infected person in communities could potentially spread the virus to four additional healthy individuals ([The problem with combining R ratios](https://plus.maths.org/content/problem-combining-r-rates)). Therefore, underestimated calculation of R0 leads further expansion of COVID-19 in communities. 
 
-
 In other words, current R0 models are not able to perfectly predict the spread of COVID-19 especially at the beginning stage of spread of the virus.
 
 One of the sophisticated approaches modeling COVID-19's R0 is to use Bayesian modeling. We believe Bayesian models are better in estimating COVID-19 R0s overtime. Bayesian approach enhances the R0 modeling in two fold:
@@ -77,7 +76,7 @@ The reason we chose 14 days MA is that COVID-19 virus, on average, its effect on
 
 Number of detected COVID-19 cases are increased significantly in March. We believe the increase was due to the increased number of tests performed and lack of social distance in NSW. Currently, the bell curve is flat and change in number of detected daily cases are minimal. This is due to increased tests and most people adopting the social distance rules.
 
-### Applying Current Bayesian Model
+### Applying Current Bayesian Model to Real-time Australian Data
 
 By applying NSW COVID-19 data to the Bayesian model described in [Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb), we get below results.
 
@@ -100,7 +99,7 @@ date|ML|Low_90|High_90
 
 Maximum Likelihood (ML) figure of R0 jumped by 5 fold at `2020-02-29` from previous day. This ML sudden jump in a single day indicates that  estimation of R0 in early stages of pandemic is inconsistent in the current model. And it is most likely that ML numbers are under estimated across the period. We believe that it is due to omitting undetected and asymptomatic cases in the model. We address and solve the issue in our proposed approach.
 
-### Applying Proposed Bayesian Model
+### Applying Proposed Bayesian Model to Real-time Australian Data
 
 ![improved_RealtimeRt](https://user-images.githubusercontent.com/49085331/82576000-8f6adb80-9bcc-11ea-8e24-4739254e3413.png)
 
