@@ -1,3 +1,12 @@
+## Summary
+
+Our aim in this exercise is to developed COVID-19 [Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) estimation model that is accurate and has high explanatory value.
+Especially, we would like to build models that predicts COVID-19 reproduction numbers in early stages of the pandemic.
+
+We used the model
+
+ 
+
 ## Background
 
 In these COVID-19 days accurately calculating the R0 ([Basic reproduction number](https://en.wikipedia.org/wiki/Basic_reproduction_number#Notes) or R naught) is tremendously imported in terms of public health and word economy. Currently in Australia COVID-19 pandemic seems to be under control. Daily detected cases, on average, is less than 10 and change rate in daily cases is minimal.
