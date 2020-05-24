@@ -6,8 +6,10 @@ Especially, we would like to build models that predicts COVID-19 reproduction nu
 
 We used the model [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb) as our base and benefited greatly of their work. We would like to thank them for their work.
 
+So, our proposed model informs the pandemic 8 days earlier. Below table shows confidence intervals (CI) and Maximum Likelihood (ML) numbers of first 10 days of pandemic at 90% confidence intervals in NSW, Australia.
+
 ### Data 
-We use [Australian NSW State's Daily COVID-19 infection](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) Australian NSW State's Daily COVID-19 infection and [worldwide daily reported COVID-19 cases data](https://covid.ourworldindata.org/data/owid-covid-data.csv). Both datasets are updated daily. So, we are able observe our COVID-19 Basic reproduction number estimations daily.
+We used [Australian NSW State's Daily COVID-19 infection](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) Australian NSW State's Daily COVID-19 infection and [worldwide daily reported COVID-19 cases data](https://covid.ourworldindata.org/data/owid-covid-data.csv). Both datasets are updated daily. So, we are able observe our COVID-19 Basic reproduction number estimations daily.
 
 ### Model
 We use the Bayesian approach mentioned in  [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
@@ -131,7 +133,7 @@ We applied the same Australian COVID-19 data to our proposed model. The results 
 
 In fact, as can be observed from above graph, at the start of testing period, R0 numbers gradually increase and passes 1. This is contrary to the current model where there is a huge jump from less than 1 to 2.6 in a single day which makes the model less reliable in getting the true R0 figures.
 
-Decision makers will tremendously benefit from above graph when making public and economical decisions. For example, by observing R0 number consequently 21st to 28th of February, it is obvious to capture that the virus will spread much faster in coming days. But its only obvious on 29th of February (and probably too late) that the virus will spread faster.
+Decision makers will tremendously benefit from above graph when making public and economical decisions.` For example, by observing R0 number consequently 21st to 28th of February, it is obvious that the virus will spread much faster in coming days`. But its only obvious on 29th of February (and probably too late) that the virus will spread faster.
 
 So, our proposed model informs the pandemic 8 days earlier. Below table shows confidence intervals (CI) and Maximum Likelihood (ML) numbers of first 10 days of pandemic at 90% confidence intervals in NSW, Australia.
 
