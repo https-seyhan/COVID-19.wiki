@@ -6,7 +6,7 @@ Especially, we would like to build models that predicts COVID-19 reproduction nu
 
 We used the model [ Estimating COVID-19's $R_t$ in Real-Time](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb) as our base and benefited greatly of their work. We would like to thank them for their work.
 
-So, our proposed model informs the pandemic 8 days earlier. Below table shows confidence intervals (CI) and Maximum Likelihood (ML) numbers of first 10 days of pandemic at 90% confidence intervals in NSW, Australia.
+Our proposed model informs the pandemic 8 days earlier. Below table shows confidence intervals (CI) and Maximum Likelihood (ML) numbers of first 10 days of pandemic at 90% confidence intervals in NSW, Australia.
 
 ### Data 
 We used [Australian NSW State's Daily COVID-19 infection](https://data.nsw.gov.au/data/dataset/aefcde60-3b0c-4bc0-9af1-6fe652944ec2/resource/21304414-1ff1-4243-a5d2-f52778048b29/download/covid-19-cases-by-notification-date-and-postcode-local-health-district-and-local-government-area.csv) Australian NSW State's Daily COVID-19 infection and [worldwide daily reported COVID-19 cases data](https://covid.ourworldindata.org/data/owid-covid-data.csv). Both datasets are updated daily. So, we are able observe our COVID-19 Basic reproduction number estimations daily.
