@@ -16,7 +16,7 @@ We use the Bayesian approach mentioned in  [ Estimating COVID-19's $R_t$ in Real
 
 But we changed the Poisson [Likelihood function](https://en.wikipedia.org/wiki/Likelihood_function) by introducing undetected and asymptomatic cases into the model. As a result, our approach improved the accuracy of COVD-19 reproduction estimation, especially at early stages of the pandemic.
 
-Our advanced Bayesian model was implemented in Python programing language.The model in Python programing language is [https://github.com/https-seyhan/COVID-19/blob/master/Advanced_covid19_Bayesian_prediction.py](https://github.com/https-seyhan/COVID-19/blob/master/Advanced_covid19_Bayesian_prediction.py)
+Our advanced Bayesian model was implemented in Python programing language. The model is in [https://github.com/https-seyhan/COVID-19/blob/master/Advanced_covid19_Bayesian_prediction.py](https://github.com/https-seyhan/COVID-19/blob/master/Advanced_covid19_Bayesian_prediction.py)
 
 ### Keywords
 COVID-19, R0, Bayesian, Poisson, Likelihood Function, Australia, NSW, Artificial Intelligence, Machine Learning,
