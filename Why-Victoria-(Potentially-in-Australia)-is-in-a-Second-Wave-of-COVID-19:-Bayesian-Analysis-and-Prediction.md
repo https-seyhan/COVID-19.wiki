@@ -1,1 +1,1 @@
-There is significant jumpy in COVID-19 in Victoria.
+There has been significant jumpy in COVID-19 in Victoria an in other states in lesser extend.
