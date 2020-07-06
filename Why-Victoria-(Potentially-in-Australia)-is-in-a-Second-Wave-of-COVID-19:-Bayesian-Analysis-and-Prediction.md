@@ -2,3 +2,5 @@ For almost two weeks, there has been significant jumpy in COVID-19 in Victoria a
 
 U.S C.D.S data showed that the actual COVID-19 cases are vastly underestimated. And actual number undetected COVID-19 cases could be 10 times higher than detected corona virus cases [according to the data released in the U.S](https://www.nytimes.com/2020/06/27/health/coronavirus-antibodies-asymptomatic.html)
 
+In addition, current COVID-19 prediction models further underestimate the future COVID-19 cases due to not incorporating the undetected COVID-19 carriers in the community (This issue, in Artificial Intelligence jargon, is called "Omitted Variable Bias"). The model I developed resolves this issue by indirectly (since we can't observe the undetected cases directly) with Advanced Bayesian approach [https://github.com/https-seyhan/COVID-19/wiki/Real-time-COVID-19-Infection-Prediction-of-Australian-NSW-population-using-Bayesian-Approach-and-Improved-Poisson-Likelihood-Function](https://github.com/https-seyhan/COVID-19/wiki/Real-time-COVID-19-Infection-Prediction-of-Australian-NSW-population-using-Bayesian-Approach-and-Improved-Poisson-Likelihood-Function)
+
