@@ -10,6 +10,8 @@ In the lights of current spike in Victorian state's COVID-19 cases, I applied ab
 
 Below real-time and 14 days moving average graph shows sharp incline in COVID-19 cases stating from end of June.
 
+![Victoria Real-Time Covid-19 Cases](https://github.com/https-seyhan/COVID-19/blob/add-license-1/COVID19_Victoria.png)
+
 
 The Enhanced Bayesian model predicts that last 5 days of R0 values average is 2.4. Daily predicted RO figures are shown in the below table. There is slight increase in daily R0 values.
 ![Last Five Days R0 Figures](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0_last5days.png)
