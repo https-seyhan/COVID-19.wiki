@@ -13,5 +13,5 @@ Below real-time and 14 days moving average graph shows sharp incline in COVID-19
 
 
 
-![Last Five Days R0 Figures](/home/saul/Pictures/last5days.png)
+![Last Five Days R0 Figures](https://github.com/https-seyhan/COVID-19/blob/add-license-1/last5days.png)
 
