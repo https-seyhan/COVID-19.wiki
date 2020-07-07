@@ -12,7 +12,7 @@ Below real-time and 14 days moving average graph shows sharp incline in COVID-19
 
 ![Victoria Real-Time Covid-19 Cases](https://github.com/https-seyhan/COVID-19/blob/add-license-1/COVID19_Victoria.png)
 
-# Real-Time R0 prediction using Advanced Bayesian Approach
+### # Real-Time R0 prediction using Advanced Bayesian Approach
 
 ![R0 Prediction of Victoria](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0%20COVID19_Victoria_cases.png)
 
