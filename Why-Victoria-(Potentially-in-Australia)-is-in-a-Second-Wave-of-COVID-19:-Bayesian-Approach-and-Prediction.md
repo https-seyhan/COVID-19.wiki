@@ -11,8 +11,7 @@ In the lights of current spike in Victorian state's COVID-19 cases, I applied ab
 Below real-time and 14 days moving average graph shows sharp incline in COVID-19 cases stating from end of June.
 
 
-
-The Enhanced Bayesian model predicts that last 5 days R0 values,on average, is 2.4. Daily predicted RO figures are shown below. Furthermore, there is daily an increase in R0 values.
+The Enhanced Bayesian model predicts that   ast 5 days of R0 values average is 2.4. Daily predicted RO figures are shown in the below table. There is a daily increase in R0 values.
 
 ![Last Five Days R0 Figures](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0_last5days.png)
 
