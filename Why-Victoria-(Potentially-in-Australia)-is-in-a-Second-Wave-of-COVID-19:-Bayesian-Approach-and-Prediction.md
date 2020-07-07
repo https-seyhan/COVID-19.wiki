@@ -10,3 +10,8 @@ In the lights of current spike in Victorian state's COVID-19 cases, I applied ab
 
 Below real-time and 14 days moving average graph shows sharp incline in COVID-19 cases stating from end of June.
 
+
+
+
+![Last Five Days R0 Figures](/home/saul/Pictures/last5days.png)
+
