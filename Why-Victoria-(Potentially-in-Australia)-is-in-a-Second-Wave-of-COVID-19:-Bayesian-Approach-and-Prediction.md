@@ -8,7 +8,7 @@ In the lights of current spike in Victorian state's COVID-19 cases, I applied ab
 
 ## Application of Advanced Bayesian R0 prediction Model to State of Victoria COVID-19 Data
 
-Below real-time and 14 days moving average graph shows sharp incline in COVID-19 cases stating from end of June.
+Below real-time and 14 days moving average graph shows sharp incline in COVID-19 cases since mid June.
 
 ![Victoria Real-Time Covid-19 Cases](https://github.com/https-seyhan/COVID-19/blob/add-license-1/COVID19_Victoria.png)
 
