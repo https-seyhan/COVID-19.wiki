@@ -6,7 +6,7 @@ In addition, current COVID-19 prediction models further underestimate the future
 
 In the lights of current spike in Victorian state's COVID-19 cases, I applied above model in order to predict the R0 (R nought) cases of Victoria from the Beginning of March to date.
 
-## Application of Advanced Bayesian R0 prediction Model to State of Victoria COVID-19 Data
+### # Application of Advanced Bayesian R0 prediction Model to State of Victoria COVID-19 Data
 
 Below real-time and 14 days moving average graph shows sharp incline in COVID-19 cases since mid June.
 
