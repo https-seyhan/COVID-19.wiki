@@ -14,6 +14,8 @@ Below real-time and 14 days moving average graph shows sharp incline in COVID-19
 
 ![Victoria Real-Time Covid-19 Cases](https://github.com/https-seyhan/COVID-19/blob/add-license-1/COVID19_Victoria.png)
 
+The graph shows that there is tremendous jumpy in Victorian state's COVID-19 cases, way above it's previous peak. This is definitely the second wave.
+
 ### Real-Time R0 prediction using Advanced Bayesian Approach
 
 The Results of R0 predictions of Advanced Real-time Bayesian models is shown below.
