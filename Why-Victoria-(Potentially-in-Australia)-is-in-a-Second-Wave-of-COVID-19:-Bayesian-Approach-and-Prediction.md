@@ -18,7 +18,7 @@ The graph shows that there is tremendous jumpy in Victorian state's COVID-19 cas
 
 ### Real-Time R0 prediction using Advanced Bayesian Approach
 
-The Results of R0 predictions of Advanced Real-time Bayesian models is shown below.
+The results of R0 predictions of my Advanced Real-time Bayesian models is plotted below.
 
 ![R0 Predictions overtime](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0%20COVID19_Victoria_cases.png)
 
