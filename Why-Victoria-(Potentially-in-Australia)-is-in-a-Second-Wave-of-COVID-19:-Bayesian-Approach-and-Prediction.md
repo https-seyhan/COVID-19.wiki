@@ -20,5 +20,5 @@ Below real-time and 14 days moving average graph shows sharp incline in COVID-19
 
 
 The Enhanced Bayesian model predicts that last 5 days of R0 values average is 2.4. Daily predicted RO figures are shown in the below table. There is slight increase in daily R0 values.
-![Last Five Days R0 Figures](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0_last5days.png)
+![Last Five Day's R0 values](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0_last5days.png)
 
