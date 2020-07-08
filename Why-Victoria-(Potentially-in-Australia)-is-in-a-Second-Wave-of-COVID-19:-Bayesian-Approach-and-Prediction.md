@@ -20,9 +20,9 @@ The Results of R0 predictions of Advanced Real-time Bayesian models is shown bel
 
 ![R0 Predictions overtime](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0%20COVID19_Victoria_cases.png)
 
-As can be observed, the R0 values were below 1, until the beginning of May. However, at the beginning of May the advanced Bayesian R0 prediction model predicts R0 figures greater then 1 for consecutive days. This shows that there were already increased infection rate in the state of Victoria. 
+As can be observed in the graph, the R0 values were below one, until the beginning of May. However, at the beginning of May, the advanced Bayesian R0 model predicts that R0 figures were greater than one for consecutive days. This shows that there were already increased infection rate in the state of Victoria. 
 
-Consequently, my model predicts that there were high rate of undetected COVID-19 cases in the community already. before, the Victorian state's restrictions were relaxed. I believe the the model(s) used by Victorian government did fail to detect this spike and therefore felt confident that the COVID-19 spread was under control.
+Consequently, the model predicts that there were high rate of undetected COVID-19 cases in the community at the beginning of May. Before the Victorian state's restrictions were relaxed. I believe the the model(s) used by Victorian government did fail to detect the spike at the beginning of May and therefore Victorian' government felt confident that the COVID-19 spread was under control in the state.
 
 Had the Victorian government used this improved Bayesian model, it would observe the peak in May and not relax the restrictions. Possibly the second wave would be prevented.
 
