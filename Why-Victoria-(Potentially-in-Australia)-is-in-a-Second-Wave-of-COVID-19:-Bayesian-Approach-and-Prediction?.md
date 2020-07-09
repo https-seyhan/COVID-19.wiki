@@ -29,7 +29,7 @@ In above graph, the R0 values were below one, until the beginning of May. Howeve
 
 ![May R0 Predicted Values](https://github.com/https-seyhan/COVID-19/blob/add-license-1/jumpinMay.png)
 
-This means that before and after the Victorian state's restrictions were relaxed, there were high rate of undetected COVID-19 cases in the community at the beginning of May and the virus was spreading at the constant rate. I believe the the model(s) used by Victorian government did fail to detect the spike at the beginning of May and therefore Victorian' government felt confident that the COVID-19 spread was under control in the state.
+This means that before and after the Victorian state's restrictions were relaxed, there were high rate of undetected COVID-19 cases in the community at the beginning of May and the virus was spreading at the constant rate. I believe that the model(s) used by Victorian government did fail to detect the spike at the beginning of May and therefore Victorian' government felt confident that the COVID-19 spread was under control in the state.
 
 
 
