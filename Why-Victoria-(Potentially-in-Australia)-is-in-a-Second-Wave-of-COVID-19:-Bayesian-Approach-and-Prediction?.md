@@ -4,7 +4,7 @@ In this approach I have used my Bayesian based uncertainty prediction model on C
 
 For almost three weeks, there has been significant jumpy in COVID-19 in Victoria and in other states in lesser extend. This suggests an second wave of COVID-19 pandemic.
 
-U.S government's C.D.S data showed that the actual COVID-19 cases are vastly underestimated. And actual number undetected COVID-19 cases could be 10 times higher than detected corona virus cases [according to the data released in the U.S](https://www.nytimes.com/2020/06/27/health/coronavirus-antibodies-asymptomatic.html)
+U.S government's [Centers for Disease Control and Prevention](https://www.cdc.gov/) data showed that the actual COVID-19 cases are vastly underestimated. And actual number undetected COVID-19 cases could be 10 times higher than detected corona virus cases [according to the data released in the U.S](https://www.nytimes.com/2020/06/27/health/coronavirus-antibodies-asymptomatic.html)
 
 In addition, current COVID-19 prediction models underestimate the future COVID-19 cases due to not incorporating the undetected COVID-19 carriers in the community (This issue, in Artificial Intelligence jargon, is called "Omitted Variable Bias"). The model I developed resolves this issue by estimating the unobserved COVID-19 cases in the Bayesian model. Details of the Real-Time Advanced Bayesian approach can be found at [https://github.com/https-seyhan/COVID-19/wiki/Real-time-COVID-19-Infection-Prediction-of-Australian-NSW-population-using-Bayesian-Approach-and-Improved-Poisson-Likelihood-Function](https://github.com/https-seyhan/COVID-19/wiki/Real-time-COVID-19-Infection-Prediction-of-Australian-NSW-population-using-Bayesian-Approach-and-Improved-Poisson-Likelihood-Function)
 
