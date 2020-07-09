@@ -1,6 +1,6 @@
 ### Summary
 
-In this approach I have used my previous Bayesian based uncertainty prediction model on COVID-19 cases of NSW, Australia, I previously developed. Further details of the model can be found at [Advanced Real-Time Bayesian Prediction Modeling of COVID-19 cases. ](https://github.com/https-seyhan/COVID-19/wiki/Real-time-COVID-19-Infection-Prediction-of-Australian-NSW-population-using-Bayesian-Approach-and-Improved-Poisson-Likelihood-Function)
+In this approach I have used my previous Bayesian based uncertainty prediction model on COVID-19 cases of Victoria, Australia. Further details of the model can be found at [Advanced Real-Time Bayesian Prediction Modeling of COVID-19 cases. ](https://github.com/https-seyhan/COVID-19/wiki/Real-time-COVID-19-Infection-Prediction-of-Australian-NSW-population-using-Bayesian-Approach-and-Improved-Poisson-Likelihood-Function)
 
 For almost two weeks, there has been significant jumpy in COVID-19 in Victoria an in other states in lesser extend.
 
