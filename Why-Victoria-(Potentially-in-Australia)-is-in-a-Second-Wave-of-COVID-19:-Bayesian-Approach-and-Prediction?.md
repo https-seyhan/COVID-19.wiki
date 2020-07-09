@@ -23,13 +23,8 @@ The graph shows that there is tremendous jumpy in Victorian state's COVID-19 cas
 The results of R0 predictions of my Advanced Real-time Bayesian models is plotted below.
 
 ![R0 Predictions overtime](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0%20COVID19_Victoria_cases.png)
-
-As can be observed in the graph, the R0 values were below one, until the beginning of May. However, at the beginning of May, the advanced Bayesian R0 model predicts that R0 figures were greater than one for consecutive days. This shows that there were already increased infection rate in the state of Victoria. The this models predicted R0 numbers at the beginning of May is shown in below table.
-
+In the graph, the R0 values were below one, until the beginning of May. However, at the beginning of May, the advanced Bayesian R0 model predicts that R0 figures were greater than one for consecutive days. This shows that there were already increased infection rate in the state of Victoria. The this models predicted R0 numbers at the beginning of May is shown in below table.
 ![May R0 Predicted Values](https://github.com/https-seyhan/COVID-19/blob/add-license-1/jumpinMay.png)
-
-
-
 This means that before and after the Victorian state's restrictions were relaxed, there were high rate of undetected COVID-19 cases in the community at the beginning of May and the virus was spreading at the constant rate. I believe the the model(s) used by Victorian government did fail to detect the spike at the beginning of May and therefore Victorian' government felt confident that the COVID-19 spread was under control in the state.
 
 
