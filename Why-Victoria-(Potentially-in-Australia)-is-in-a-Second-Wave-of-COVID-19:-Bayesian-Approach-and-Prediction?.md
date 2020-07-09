@@ -30,9 +30,6 @@ Consequently, the model predicts that there were high rate of undetected COVID-1
 
 Had the Victorian government used this improved Bayesian model, it would observe the peak in May and not relax the restrictions. Possibly the second wave would be prevented.
 
-Had the 
-
-
-The Enhanced Bayesian model predicts that last 5 days of R0 values average is 2.4. Daily predicted RO figures are shown in the below table. There is slight increase in daily R0 values.
+The Enhanced Bayesian model predicts that last 5 days of R0 average is 2.4. Daily predicted RO figures are shown in the below table. The table shows that there is slight increase in daily R0 values.However, R0 numbers are quite high indicating stopping the rate of spread of COVID-19 is difficult.
 ![Last Five Day's R0 values](https://github.com/https-seyhan/COVID-19/blob/add-license-1/R0_last5days.png)
 
